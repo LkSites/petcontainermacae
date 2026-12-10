@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pet Container Macaé | Loja, Banho & Tosa</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Cabeçalho -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="#inicio" class="logo-link">
+                <img src="petcontainermacae.jpg" alt="Logo Pet Container Macaé" class="logo-img">
+                <div class="logo-text">
+                    <span>MACAÉ • RJ</span>
+                    <strong>PET CONTAINER</strong>
+                </div>
+            </a>
+
+            <nav class="nav-menu" id="nav-menu">
+                <a href="#inicio" class="nav-link">Início</a>
+                <a href="#sobre" class="nav-link">Sobre Nós</a>
+                <a href="#servicos" class="nav-link">Serviços</a>
+                <a href="#loja" class="nav-link">Loja</a>
+                <a href="#contato" class="nav-link">Contato & Mapa</a>
+            </nav>
+
+            <div class="header-actions">
+                <button class="cart-btn" id="open-cart" aria-label="Abrir sacola">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-badge" id="cart-count">0</span>
+                </button>
+                <button class="mobile-toggle" id="mobile-toggle" aria-label="Abrir menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Seção Principal (Hero) -->
+    <section id="inicio" class="hero">
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <span class="badge-tag"><i class="fas fa-paw"></i> O Pet Shop mais charmoso de Macaé</span>
+                <h1>Tudo o que seu pet precisa no <span>Pet Container Macaé</span></h1>
+                <p>Cuidado carinhoso para cães e gatos, banho e tosa com produtos selecionados e uma loja completa com entrega rápida em Macaé.</p>
+                <div class="hero-buttons">
+                    <a href="#loja" class="btn btn-primary"><i class="fas fa-store"></i> Ver Produtos da Loja</a>
+                    <a href="#servicos" class="btn btn-outline"><i class="fab fa-whatsapp"></i> Agendar Atendimento</a>
+                </div>
+            </div>
+
+            <div class="hero-image-wrapper">
+                <img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?auto=format&fit=crop&w=800&q=80" alt="Cães felizes no Pet Container Macaé" class="hero-main-img">
+                <div class="floating-card">
+                    <img src="petcontainermacae.jpg" alt="Selo Pet Container">
+                    <div>
+                        <strong>@petcontainermacae</strong>
+                        <span>Cães & Gatos • Macaé/RJ</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Sobre Nós -->
+    <section id="sobre" class="about section-padding">
+        <div class="container about-grid">
+            <div class="about-img-box">
+                <img src="https://images.unsplash.com/photo-1583337130417-3346a1be7dee?auto=format&fit=crop&w=700&q=80" alt="Cachorro cuidado com carinho" class="about-img">
+            </div>
+            <div class="about-text">
+                <span class="section-subtitle">Nossa História</span>
+                <h2>Um conceito moderno, acolhedor e apaixonado por pets</h2>
+                <p>O <strong>Pet Container Macaé</strong> traz uma proposta diferenciada para quem busca praticidade, higiene impecável e atendimento humanizado para cães e gatos.</p>
+                <p>Aqui cada pet é tratado como parte da família, com produtos de alta qualidade e uma equipe dedicada ao bem-estar animal.</p>
+                <ul class="about-features">
+                    <li><i class="fas fa-check-circle"></i> Ambiente climatizado, seguro e higienizado</li>
+                    <li><i class="fas fa-check-circle"></i> Rações, petiscos, brinquedos e acessórios selecionados</li>
+                    <li><i class="fas fa-check-circle"></i> Atendimento rápido e pedido fácil pelo WhatsApp</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Serviços -->
+    <section id="servicos" class="services section-padding">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Cuidado & Bem-Estar</span>
+                <h2>Nossos Serviços</h2>
+                <p>Agende o horário do seu melhor amigo diretamente pelo nosso WhatsApp em poucos segundos.</p>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card">
+                    <img src="https://images.unsplash.com/photo-1516734212186-a967f81ad0d7?auto=format&fit=crop&w=600&q=80" alt="Banho Completo">
+                    <div class="service-body">
+                        <h3>Banho & Hidratação</h3>
+                        <p>Produtos suaves e específicos para cada tipo de pelagem, deixando seu pet limpo, cheiroso e relaxado.</p>
+                        <button class="btn btn-secondary agendar-btn" data-servico="Banho & Hidratação">
+                            <i class="fab fa-whatsapp"></i> Agendar Banho
+                        </button>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <img src="https://images.unsplash.com/photo-1596492784531-6e6eb5ea9993?auto=format&fit=crop&w=600&q=80" alt="Tosa Higiênica e Geral">
+                    <div class="service-body">
+                        <h3>Tosa Higiênica & Geral</h3>
+                        <p>Tosa na tesoura ou máquina com todo cuidado e paciência para garantir conforto térmico e higiene.</p>
+                        <button class="btn btn-secondary agendar-btn" data-servico="Tosa Higiênica & Geral">
+                            <i class="fab fa-whatsapp"></i> Agendar Tosa
+                        </button>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=600&q=80" alt="Cuidados para Gatos">
+                    <div class="service-body">
+                        <h3>Espaço & Cuidado Felino</h3>
+                        <p>Atendimento tranquilo e adaptado para gatos, com itens exclusivos de higiene, arranhadores e petiscos.</p>
+                        <button class="btn btn-secondary agendar-btn" data-servico="Atendimento para Gatos">
+                            <i class="fab fa-whatsapp"></i> Falar no WhatsApp
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Loja Virtual -->
+    <section id="loja" class="shop section-padding">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Pet Shop Online</span>
+                <h2>Loja Pet Container Macaé</h2>
+                <p>Escolha os produtos abaixo, adicione à sacola e envie seu pedido pronto pelo WhatsApp.</p>
+            </div>
+
+            <div class="shop-filters">
+                <button class="filter-btn active" data-category="todos">Todos</button>
+                <button class="filter-btn" data-category="racoes">Rações & Petiscos</button>
+                <button class="filter-btn" data-category="brinquedos">Brinquedos</button>
+                <button class="filter-btn" data-category="higiene">Higiene</button>
+                <button class="filter-btn" data-category="acessorios">Acessórios</button>
+            </div>
+
+            <div class="products-grid" id="products-grid"></div>
+        </div>
+    </section>
+
+    <!-- Seção Contato & Localização (Maps) -->
+    <section id="contato" class="contact-section section-padding">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Onde Estamos</span>
+                <h2>Fale Conosco & Venha Visitar</h2>
+                <p>Entre em contato pelo WhatsApp, siga nosso Instagram ou trace sua rota no mapa até a nossa loja em Macaé.</p>
+            </div>
+
+            <div class="contact-grid">
+                <!-- Cartões Visíveis de Contato -->
+                <div class="contact-cards">
+                    <a href="https://wa.me/5522999999999?text=Ol%C3%A1%2C%20Pet%20Container%20Maca%C3%A9!%20Vim%20pelo%20site." target="_blank" class="contact-card whatsapp-card">
+                        <div class="contact-icon">
+                            <i class="fab fa-whatsapp"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>WhatsApp</h3>
+                            <p>(22) 99999-9999</p>
+                            <span>Clique para conversar agora &rarr;</span>
+                        </div>
+                    </a>
+
+                    <a href="https://instagram.com/petcontainermacae" target="_blank" class="contact-card instagram-card">
+                        <div class="contact-icon">
+                            <i class="fab fa-instagram"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Instagram</h3>
+                            <p>@petcontainermacae</p>
+                            <span>Acompanhe novidades e fotos &rarr;</span>
+                        </div>
+                    </a>
+
+                    <div class="contact-card location-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Endereço & Horário</h3>
+                            <p>Macaé - Rio de Janeiro, RJ</p>
+                            <span>Seg a Sáb: 08h30 às 18h30</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mapa Incorporado (Google Maps Macaé) -->
+                <div class="map-wrapper">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d59036.88561477274!2d-41.82575035!3d-22.37126115!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x963063f47a3991%3A0x8c70a149e013519e!2sMaca%C3%A9%2C%20RJ!5e0!3m2!1spt-BR!2sbr!4v1700000000000!5m2!1spt-BR!2sbr" 
+                        width="100%" 
+                        height="100%" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade"
+                        title="Localização Pet Container Macaé">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-logo-area">
+                <img src="petcontainermacae.jpg" alt="Logo Pet Container Macaé" class="footer-logo">
+                <div>
+                    <h3>Pet Container Macaé</h3>
+                    <p>Carinho, qualidade e praticidade para o seu melhor amigo.</p>
+                </div>
+            </div>
+
+            <div class="footer-socials">
+                <a href="https://wa.me/5522999999999" target="_blank" class="social-pill wa">
+                    <i class="fab fa-whatsapp"></i> WhatsApp
+                </a>
+                <a href="https://instagram.com/petcontainermacae" target="_blank" class="social-pill ig">
+                    <i class="fab fa-instagram"></i> @petcontainermacae
+                </a>
+                <a href="#contato" class="social-pill map">
+                    <i class="fas fa-map-marker-alt"></i> Macaé - RJ
+                </a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Pet Container Macaé (@petcontainermacae). Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Carrinho Lateral -->
+    <div class="cart-overlay" id="cart-overlay"></div>
+    <aside class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-header">
+            <h3><i class="fas fa-shopping-bag"></i> Sua Sacola</h3>
+            <button class="close-cart" id="close-cart">&times;</button>
+        </div>
+
+        <div class="cart-items" id="cart-items"></div>
+
+        <div class="cart-footer">
+            <div class="cart-total-row">
+                <span>Total:</span>
+                <strong id="cart-total">R$ 0,00</strong>
+            </div>
+            <button class="btn btn-primary btn-block" id="checkout-btn">
+                <i class="fab fa-whatsapp"></i> Finalizar no WhatsApp
+            </button>
+        </div>
+    </aside>
+
+    <script src="script.js"></script>
+</body>
+</html>
